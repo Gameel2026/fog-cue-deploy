@@ -15,7 +15,7 @@ All live runs so far were made with the device on a desk. This amendment adds a 
 
 Device B (Pixel 7, Android 17, stock build) runs the Amendment 3 version of the application with the frozen model (hash `5b53630c…`) and the home thresholds. It is worn in a belt at the centre of the lower back, in portrait position, with the charging port down and the screen facing away from the body. The screen is off during the run and the charger is unplugged.
 
-The screen direction follows from the application mapping (V = −y/g, ML = x/g, AP = −z/g). With the screen facing away from the body, AP points forwards, as in DeFOG, whose thresholds are used on the device. The datasets do not document the axis directions, so the AP direction was estimated from the signals (`fd_axes.py`, `fd_axes_sts.py`). In the same check, AP in tDCS-FoG pointed the opposite way to AP in DeFOG. The ML direction could not be determined.
+The screen direction follows from the application mapping (V = −y/g, ML = x/g, AP = −z/g). With the screen facing away from the body, AP points forwards, as in DeFOG, whose thresholds are used on the device. No statement of the AP direction was found for DeFOG or tDCS-FoG in the dataset files and the contest paper that were checked, so the AP direction was estimated from the signals (`fd_axes.py`, `fd_axes_sts.py`). In the same check, AP in tDCS-FoG pointed the opposite way to AP in DeFOG. The ML direction could not be determined.
 
 ## Protocol (22 min)
 
