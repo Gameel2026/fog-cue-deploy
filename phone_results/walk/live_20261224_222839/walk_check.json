@@ -1,0 +1,10 @@
+{
+  "minutes_recorded": 22.0000419466,
+  "orientation_change_start_to_end_deg": 4.354556019089875,
+  "checks": {
+    "application finished normally": true,
+    "full length recorded": true,
+    "frozen model used": true,
+    "phone did not move in the belt (20 deg or less)": true
+  }
+}

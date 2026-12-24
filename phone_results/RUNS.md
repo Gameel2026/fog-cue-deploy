@@ -65,3 +65,12 @@ Device A current is analysed with `--current-unit ma`. Projected battery use of 
 | `out_B_stream` | B | 23:17 | 45,000 | 0 | 3600 | 100% | 18.5 / 53.1 / 118.4 ms |
 
 Both devices received the same input samples. On-phone processing median was 18.3 ms (A) and 9.4 ms (B). CPU duty cycle was 4.9% (A) and 2.9% (B).
+
+## On-body walking test of Amendment 5 (Device B)
+
+| Folder | Purpose | Minutes | Result |
+|---|---|---|---|
+| `walk/live_20261224_221702` | setup check | 3 | accepted (`walk_setup.json`); decisions were not read before the walking run |
+| `walk/live_20261224_222839` | walking run | 22 | valid (`walk_check.json`), not repeated |
+
+Walking run: 2,619 decisions, 100% agreement with the offline replay, maximum \|Δp\| 3.0e-7, 100% within 100 ms, delay 29.5 ms (median) and 80.8 ms (maximum), longest sampling gap 39 ms. No cue activation occurred. The cue probability reached 0.79 while the device was being fitted (minute 0.6) and at most 0.34 from minute 2 onwards. The orientation changed by 4.4° between the first and last quiet standing. The replay was made with NumPy 1.24.3. Results by activity are in `walk_by_segment.csv`.
