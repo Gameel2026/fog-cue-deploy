@@ -1,0 +1,27 @@
+{
+  "model_is_frozen_model": true,
+  "sampling": {
+    "samples": 21870,
+    "input_rate_hz": 121.50449112834653,
+    "interval_median_ms": 8.221648,
+    "interval_sd_ms": 0.49378891733809593,
+    "gaps_over_1p5x_median": 10,
+    "gaps_over_100ms": 0,
+    "largest_gap_ms": 43.168747
+  },
+  "quiet_standing": {
+    "V": -0.9970037322195812,
+    "ML": 0.048059455561930725,
+    "AP": -0.06061226502380937,
+    "angle_from_vertical_deg": 4.436458675419817
+  },
+  "largest_AP_change_in_bow_g": -0.9491349889360498,
+  "checks": {
+    "upright (V at or below -0.90)": true,
+    "not tilted sideways (|ML| at most 0.17)": true,
+    "screen faces away from the body (AP falls by 0.2 or more in a forward bow)": true,
+    "input rate at least 100 Hz": true,
+    "no gap over 100 ms": true
+  },
+  "setup_accepted": true
+}

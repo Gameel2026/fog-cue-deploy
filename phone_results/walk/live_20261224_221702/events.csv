@@ -1,0 +1,7 @@
+elapsed_ns,event
+87972316468522,start mode=live minutes=3 model_sha256=5b53630ce6047fed97cd7b7dd28c070d589823076b4b73ab28abc4a4922b3912
+87972316579810,sensor name=LSM6DSV Accelerometer wake_up=false
+87972326370011,sensor_on
+87982337220968,input rate=121.1717 path=resampled first_sample_after_ns=87982332510780
+88152328004051,sensor_off
+88152329085594,finish Done. decisions=339 loop_decisions=0

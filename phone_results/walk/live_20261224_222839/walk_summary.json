@@ -1,0 +1,81 @@
+{
+  "primary": {
+    "windows": 2619,
+    "decision_agreement_%": 100.0,
+    "max_abs_dp": 2.980235292993072e-07,
+    "within_100ms_%": 100.0,
+    "delay_median_ms": 29.4544,
+    "delay_p99_ms": 40.289300000000026,
+    "delay_max_ms": 80.8118,
+    "source_sample_match": true,
+    "samples": 160532,
+    "input_rate_hz": 121.61627410100985,
+    "interval_median_ms": 8.22288,
+    "interval_sd_ms": 0.08626513286492828,
+    "gaps_over_1p5x_median": 4,
+    "gaps_over_100ms": 0,
+    "largest_gap_ms": 39.058822,
+    "expected_decisions": 2620
+  },
+  "finished": true,
+  "descriptive": {
+    "whole_run": {
+      "cue_activations": 0,
+      "hours": 0.36375,
+      "cue_activations_per_hour": 0.0,
+      "cue_on_%": 0.0
+    },
+    "walking_parts": {
+      "cue_activations": 0,
+      "hours": 0.25,
+      "cue_activations_per_hour": 0.0,
+      "cue_on_%": 0.0
+    },
+    "standing_start": {
+      "V": -0.9938163852495063,
+      "ML": -0.05777130118488528,
+      "AP": -0.0948233577184974,
+      "angle_from_vertical_deg": 6.375039633302437,
+      "angle_from_DeFOG_walking_deg": 7.448895476877615
+    },
+    "standing_end": {
+      "V": -0.9992569977351089,
+      "ML": -0.02986788709992641,
+      "AP": -0.024359018814444727,
+      "angle_from_vertical_deg": 2.208816271197259,
+      "angle_from_DeFOG_walking_deg": 10.866024992988113
+    },
+    "orientation_change_start_to_end_deg": 4.354556019089875,
+    "DeFOG_reference": {
+      "V": -0.9776752133997532,
+      "ML": -0.00011752143175848438,
+      "AP": -0.2101217820514101,
+      "patients": 37,
+      "angle_between_patients_median_deg": 8.233107647200132,
+      "angle_between_patients_max_deg": 22.608495434696426
+    }
+  },
+  "DeFOG_patients_without_FoG": {
+    "patients": 8,
+    "false_alarms_per_hour_each": [
+      0.0,
+      0.0,
+      5.9,
+      6.9,
+      7.2,
+      8.0,
+      9.7,
+      17.1
+    ],
+    "cue_on_%_each": [
+      0.0,
+      0.0,
+      0.4,
+      1.9,
+      2.3,
+      2.5,
+      2.9,
+      3.0
+    ]
+  }
+}
