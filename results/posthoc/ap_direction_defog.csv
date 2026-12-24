@@ -1,0 +1,2 @@
+dataset,patients,patients_forwards,patients_backwards,undetermined,estimated_direction,model_data,condition,patients_inverted,decision_agreement_%,coverage_%,coverage_surrogate,p_coverage,false_alarms_per_hour,cue_on_%
+defog,45,32,2,11,forwards,in-sample,as recorded,0,100.0,47.45547073791349,43.75966921119593,0.0004997501249375312,3.5792500235123406,8.809066358543042

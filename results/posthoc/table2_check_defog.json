@@ -1,0 +1,21 @@
+{
+  "dataset": "defog",
+  "false_alarms_per_hour": 12.57574332585417,
+  "coverage_%": 40.5852417302799,
+  "timely_%": 7.379134860050891,
+  "cue_specificity": 0.9151235148496226,
+  "cue_sensitivity": 0.3940723102951313,
+  "cue_on_%": 11.802523210039098,
+  "episodes": 786,
+  "eligible_episodes": 393,
+  "hours": 20.674722222222222,
+  "coverage_surrogate": 39.467111959287536,
+  "p_coverage": 0.1729135432283858,
+  "timely_surrogate": 4.529516539440203,
+  "p_timely": 0.006496751624187906,
+  "auc": 0.733391865423385,
+  "patients": 45,
+  "windows": 148858,
+  "max_abs_difference_from_stored": 0.0,
+  "keys_compared": 14
+}

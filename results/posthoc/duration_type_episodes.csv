@@ -1,0 +1,84 @@
+subject,type,duration_s,covered,chance_%,gain_points,stratum
+1,akinesia,9.5,0,0.0,0.0,4 to 10.5 s
+1,akinesia,13.0,0,0.0,0.0,over 10.5 s
+1,akinesia,101.5,1,100.0,0.0,over 10.5 s
+1,akinesia,47.0,1,100.0,0.0,over 10.5 s
+1,akinesia,4.5,0,0.0,0.0,4 to 10.5 s
+11,akinesia,2.0,0,0.0,0.0,up to 4 s
+11,trembling,7.0,0,0.0,0.0,4 to 10.5 s
+11,trembling,3.0,0,0.0,0.0,up to 4 s
+11,akinesia,2.5,0,0.0,0.0,up to 4 s
+11,trembling,8.0,0,0.0,0.0,4 to 10.5 s
+11,trembling,5.5,0,0.0,0.0,4 to 10.5 s
+11,akinesia,7.5,0,0.0,0.0,4 to 10.5 s
+11,akinesia,6.0,0,0.0,0.0,4 to 10.5 s
+11,akinesia,16.0,0,0.0,0.0,over 10.5 s
+12,shuffling,3.0,1,86.65,13.349999999999994,up to 4 s
+12,shuffling,5.0,0,65.0,-65.0,4 to 10.5 s
+12,shuffling,3.5,1,92.15,7.849999999999994,up to 4 s
+12,akinesia,40.5,0,0.0,0.0,over 10.5 s
+13,trembling,2.5,0,0.0,0.0,up to 4 s
+13,shuffling,5.0,0,0.0,0.0,4 to 10.5 s
+13,trembling,12.0,0,0.0,0.0,over 10.5 s
+15,trembling,6.0,1,81.10000000000001,18.89999999999999,4 to 10.5 s
+15,trembling,4.0,1,73.45,26.549999999999997,up to 4 s
+15,trembling,5.5,1,80.95,19.049999999999997,4 to 10.5 s
+15,trembling,7.0,1,78.60000000000001,21.39999999999999,4 to 10.5 s
+15,trembling,6.5,0,0.0,0.0,4 to 10.5 s
+15,trembling,4.0,0,10.35,-10.35,up to 4 s
+15,trembling,2.0,1,4.35,95.65,up to 4 s
+15,trembling,11.0,1,95.39999999999999,4.6000000000000085,over 10.5 s
+15,trembling,15.5,1,100.0,0.0,over 10.5 s
+16,trembling,1.0,0,0.0,0.0,up to 4 s
+17,shuffling,0.5,0,0.0,0.0,up to 4 s
+19,akinesia,25.0,1,85.55,14.450000000000003,over 10.5 s
+19,trembling,19.0,1,77.60000000000001,22.39999999999999,over 10.5 s
+19,akinesia,20.0,1,85.65,14.349999999999994,over 10.5 s
+19,akinesia,14.0,1,78.10000000000001,21.89999999999999,over 10.5 s
+19,akinesia,14.0,1,79.0,21.0,over 10.5 s
+19,akinesia,11.0,1,42.5,57.5,over 10.5 s
+19,trembling,6.5,1,38.05,61.95,4 to 10.5 s
+19,akinesia,40.0,1,63.14999999999999,36.85000000000001,over 10.5 s
+19,trembling,14.5,0,38.7,-38.7,over 10.5 s
+2,trembling,1.5,0,42.5,-42.5,up to 4 s
+2,akinesia,10.0,1,55.25,44.75,4 to 10.5 s
+2,akinesia,15.5,1,62.150000000000006,37.849999999999994,over 10.5 s
+2,akinesia,12.0,1,55.65,44.35,over 10.5 s
+2,akinesia,25.5,0,63.1,-63.1,over 10.5 s
+2,akinesia,5.0,0,40.65,-40.65,4 to 10.5 s
+2,akinesia,5.5,0,40.2,-40.2,4 to 10.5 s
+2,akinesia,2.5,1,36.6,63.4,up to 4 s
+2,akinesia,12.0,1,47.65,52.35,over 10.5 s
+2,trembling,24.0,1,62.3,37.7,over 10.5 s
+2,akinesia,15.0,1,51.05,48.95,over 10.5 s
+2,akinesia,64.0,1,100.0,0.0,over 10.5 s
+2,akinesia,108.5,1,100.0,0.0,over 10.5 s
+20,shuffling,2.0,0,0.0,0.0,up to 4 s
+20,shuffling,2.5,0,0.0,0.0,up to 4 s
+20,trembling,5.0,0,0.0,0.0,4 to 10.5 s
+20,trembling,1.5,0,0.0,0.0,up to 4 s
+20,trembling,5.0,0,0.0,0.0,4 to 10.5 s
+20,shuffling,1.0,0,0.0,0.0,up to 4 s
+21,trembling,4.0,0,25.4,-25.4,up to 4 s
+21,shuffling,2.0,0,18.4,-18.4,up to 4 s
+22,trembling,7.0,0,37.65,-37.65,4 to 10.5 s
+22,trembling,2.0,0,28.15,-28.15,up to 4 s
+3,trembling,4.0,1,35.25,64.75,up to 4 s
+3,akinesia,10.5,1,39.800000000000004,60.199999999999996,4 to 10.5 s
+3,akinesia,13.5,0,43.9,-43.9,over 10.5 s
+3,akinesia,11.5,1,46.85,53.15,over 10.5 s
+3,akinesia,16.0,1,54.900000000000006,45.099999999999994,over 10.5 s
+3,akinesia,24.0,1,99.55000000000001,0.44999999999998863,over 10.5 s
+3,trembling,7.5,1,73.95,26.049999999999997,4 to 10.5 s
+4,shuffling,4.5,0,0.0,0.0,4 to 10.5 s
+5,akinesia,6.0,0,0.0,0.0,4 to 10.5 s
+9,shuffling,2.5,0,0.0,0.0,up to 4 s
+9,shuffling,3.5,0,0.0,0.0,up to 4 s
+9,shuffling,1.0,0,0.0,0.0,up to 4 s
+9,shuffling,3.0,0,0.0,0.0,up to 4 s
+9,trembling,2.5,0,0.0,0.0,up to 4 s
+9,akinesia,3.5,0,0.0,0.0,up to 4 s
+9,shuffling,2.0,0,0.0,0.0,up to 4 s
+9,shuffling,1.0,0,0.0,0.0,up to 4 s
+9,shuffling,3.0,0,0.0,0.0,up to 4 s
+9,shuffling,2.0,0,0.0,0.0,up to 4 s

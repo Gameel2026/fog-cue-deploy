@@ -1,0 +1,3 @@
+dataset,patients,patients_forwards,patients_backwards,undetermined,estimated_direction,model_data,condition,patients_inverted,decision_agreement_%,coverage_%,coverage_surrogate,p_coverage,false_alarms_per_hour,cue_on_%
+Multimodal,6,0,1,5,backwards,external,as recorded,0,100.0,63.04347826086956,62.46413043478261,0.47426286856571714,4.5743329097839895,52.21455799600654
+Multimodal,6,0,1,5,backwards,external,AP matched to DeFOG,6,81.43038664004357,51.44927536231884,47.92644927536232,0.09995002498750624,2.6139045198765656,37.29351969504447

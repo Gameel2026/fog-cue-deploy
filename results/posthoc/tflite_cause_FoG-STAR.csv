@@ -1,0 +1,15 @@
+dataset,version,windows,max_abs_dp,p99.9_abs_dp,windows_over_1e-5,windows_over_1e-3,decisions_changed,worst_row,worst_row_context
+"FoG-STAR","TensorFlow Keras, no conversion",10073,1.01328e-06,3.27826e-07,0,0,0,7709,23
+"FoG-STAR","fused LSTM, default (XNNPACK on), reset",10073,0.0010758,0.000360233,56,2,0,7296,28
+"FoG-STAR","fused LSTM, cell_clip changed from 10 to 0, reset",10073,8.9407e-07,5.06639e-07,0,0,0,7709,23
+"FoG-STAR","NumPy LSTM, no cell limit",10073,5.36442e-07,2.38419e-07,0,0,0,7709,23
+"FoG-STAR","NumPy LSTM, cell limited to 10",10073,0.00107592,0.00036025,56,2,0,7296,28
+"FoG-STAR","unrolled LSTM, default (XNNPACK on)",10073,3.57628e-07,2.68221e-07,0,0,0,9488,32
+"FoG-STAR","fused LSTM, XNNPACK off, reset",10073,0.0010758,0.000360233,56,2,0,7296,28
+"FoG-STAR","fused LSTM, XNNPACK off, 1 thread(s), reset",10073,0.0010758,0.000360233,56,2,0,7296,28
+"FoG-STAR","fused LSTM, XNNPACK off, 4 thread(s), reset",10073,0.0010758,0.000360233,56,2,0,7296,28
+"FoG-STAR","fused LSTM, new interpreter for every batch",10073,0.0010758,0.000360233,56,2,0,7296,28
+"FoG-STAR","fused LSTM, no state reset",10073,0.880315,0.65432,7907,5312,196,9510,12
+"FoG-STAR","unrolled LSTM, XNNPACK off",10073,8.9407e-07,4.15087e-07,0,0,0,7709,23
+"FoG-STAR","fused LSTM, reference kernels, reset",10073,0.0010758,0.000360233,56,2,0,7296,28
+"FoG-STAR","unrolled LSTM, reference kernels",10073,5.06639e-07,2.68221e-07,0,0,0,1811,32

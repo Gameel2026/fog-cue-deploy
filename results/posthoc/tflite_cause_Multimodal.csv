@@ -1,0 +1,13 @@
+dataset,version,windows,max_abs_dp,p99.9_abs_dp,windows_over_1e-5,windows_over_1e-3,decisions_changed,worst_row,worst_row_context
+"Multimodal","TensorFlow Keras, no conversion",11018,5.96046e-07,3.57628e-07,0,0,0,3327,32
+"Multimodal","fused LSTM, default (XNNPACK on), reset",11018,0.0032188,0.000962963,60,11,0,1264,32
+"Multimodal","fused LSTM, cell_clip changed from 10 to 0, reset",11018,1.13249e-06,5.66244e-07,0,0,0,10660,32
+"Multimodal","NumPy LSTM, no cell limit",11018,7.7486e-07,2.98023e-07,0,0,0,2875,32
+"Multimodal","NumPy LSTM, cell limited to 10",11018,0.00321889,0.000962963,60,11,0,1264,32
+"Multimodal","unrolled LSTM, default (XNNPACK on)",11018,4.76837e-07,4.16726e-07,0,0,0,2890,32
+"Multimodal","fused LSTM, XNNPACK off, reset",11018,0.0032188,0.000962964,60,11,0,1264,32
+"Multimodal","fused LSTM, XNNPACK off, 1 thread(s), reset",11018,0.0032188,0.000962964,60,11,0,1264,32
+"Multimodal","fused LSTM, XNNPACK off, 4 thread(s), reset",11018,0.0032188,0.000962964,60,11,0,1264,32
+"Multimodal","fused LSTM, new interpreter for every batch",11018,0.0032188,0.000962963,60,11,0,1264,32
+"Multimodal","fused LSTM, no state reset",11018,0.928387,0.877575,9015,7883,525,10117,32
+"Multimodal","unrolled LSTM, XNNPACK off",11018,7.7486e-07,3.87177e-07,0,0,0,10031,32

@@ -1,0 +1,23 @@
+{
+  "dataset": "Daphnet",
+  "false_alarms_per_hour": 8.078541374474053,
+  "coverage_%": 74.15254237288136,
+  "timely_%": 3.6458333333333335,
+  "cue_specificity": 0.8016846109431783,
+  "cue_sensitivity": 0.7062993394554535,
+  "cue_on_%": 28.676016830294532,
+  "episodes": 236,
+  "eligible_episodes": 192,
+  "hours": 4.951388888888889,
+  "coverage_surrogate": 45.72097457627119,
+  "p_coverage": 0.0004997501249375312,
+  "timely_surrogate": 2.686979166666667,
+  "p_timely": 0.24687656171914044,
+  "auc": 0.8085071448547291,
+  "patients": 10,
+  "windows": 35650,
+  "max_abs_dp_vs_logged": 8.940696716863705e-07,
+  "decisions_differing_from_logged": 0,
+  "max_abs_difference_from_stored": 2.7359375875946057e-09,
+  "keys_compared": 15
+}

@@ -1,0 +1,4 @@
+dataset,version,windows,max_abs_dp,p99.9_abs_dp,windows_over_1e-5,windows_over_1e-3,decisions_changed,worst_row,worst_row_context
+"tdcsfog","TensorFlow Keras, no conversion",109967,7.30157e-07,2.5332e-07,0,0,0,54631,32
+"tdcsfog","fused LSTM, default (XNNPACK on), reset",109967,0.00981352,0.00126613,1082,134,0,75998,32
+"tdcsfog","fused LSTM, cell_clip changed from 10 to 0, reset",109967,8.9407e-07,3.57628e-07,0,0,0,94741,32

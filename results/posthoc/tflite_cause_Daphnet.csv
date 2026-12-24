@@ -1,0 +1,13 @@
+dataset,version,windows,max_abs_dp,p99.9_abs_dp,windows_over_1e-5,windows_over_1e-3,decisions_changed,worst_row,worst_row_context
+"Daphnet","TensorFlow Keras, no conversion",35650,9.53674e-07,2.98023e-07,0,0,0,253,32
+"Daphnet","fused LSTM, default (XNNPACK on), reset",35650,0.0217702,0.00598658,1233,200,0,9695,32
+"Daphnet","fused LSTM, cell_clip changed from 10 to 0, reset",35650,1.51992e-06,5.06639e-07,0,0,0,1509,32
+"Daphnet","NumPy LSTM, no cell limit",35650,6.55651e-07,2.68221e-07,0,0,0,253,32
+"Daphnet","NumPy LSTM, cell limited to 10",35650,0.0217702,0.00598658,1232,200,0,9695,32
+"Daphnet","unrolled LSTM, default (XNNPACK on)",35650,1.07288e-06,2.98023e-07,0,0,0,253,32
+"Daphnet","fused LSTM, XNNPACK off, reset",35650,0.0217702,0.00598658,1232,200,0,9695,32
+"Daphnet","fused LSTM, XNNPACK off, 1 thread(s), reset",35650,0.0217702,0.00598658,1232,200,0,9695,32
+"Daphnet","fused LSTM, XNNPACK off, 4 thread(s), reset",35650,0.0217702,0.00598658,1232,200,0,9695,32
+"Daphnet","fused LSTM, new interpreter for every batch",35650,0.0217702,0.00598658,1233,200,0,9695,32
+"Daphnet","fused LSTM, no state reset",35650,0.896834,0.755143,33565,27423,1296,20573,4
+"Daphnet","unrolled LSTM, XNNPACK off",35650,1.3411e-06,3.57628e-07,0,0,0,1509,32
