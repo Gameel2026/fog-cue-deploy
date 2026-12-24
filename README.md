@@ -70,7 +70,7 @@ Paths to the raw data are set in `fd_config.py`. `--quick` writes to `results_qu
 | `results/` | frozen model record, cross-validation, external, precision, fault and fidelity results |
 | `results/posthoc/` | outputs of the later post hoc analyses |
 | `results/edge/` | model, replay and hash files used on the devices |
-| `phone_results/` | outputs of all device runs; raw sample logs are gzip-compressed |
+| `phone_results/` | outputs of all device runs, including the on-body test of Amendment 5 in `walk/`; raw sample logs are gzip-compressed |
 | `figures/` | coverage and false-alarm trade-off of the selected candidate |
 The post hoc scripts were added after the planned analyses and were not pre-registered. They do not change the frozen model, thresholds or criteria. Run them from the repository root after the planned scripts, for example `python fd_patient_level.py`.
 
