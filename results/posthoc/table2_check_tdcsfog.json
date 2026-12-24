@@ -1,0 +1,21 @@
+{
+  "dataset": "tdcsfog",
+  "false_alarms_per_hour": 14.076950357834624,
+  "coverage_%": 59.009009009009006,
+  "timely_%": 8.88030888030888,
+  "cue_specificity": 0.7934384877691792,
+  "cue_sensitivity": 0.7160939139559287,
+  "cue_on_%": 41.85164640301181,
+  "episodes": 1110,
+  "eligible_episodes": 777,
+  "hours": 15.273194444444444,
+  "coverage_surrogate": 51.37648648648649,
+  "p_coverage": 0.0004997501249375312,
+  "timely_surrogate": 6.104182754182754,
+  "p_timely": 0.0009995002498750624,
+  "auc": 0.8175410930781652,
+  "patients": 62,
+  "windows": 109967,
+  "max_abs_difference_from_stored": 0.0,
+  "keys_compared": 14
+}

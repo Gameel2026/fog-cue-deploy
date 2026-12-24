@@ -3,7 +3,7 @@
 
 Decision fidelity of a freezing-of-gait cue controller from training to Android devices.
 
-The analysis plan is in `PLAN.md`. Amendments are in `AMENDMENT_1.md` to `AMENDMENT_4.md`, each committed before the analysis it affects. Device labels follow Amendment 4. All device runs are listed in `phone_results/RUNS.md`.
+The analysis plan is in `PLAN.md`. Amendments are in `AMENDMENT_1.md` to `AMENDMENT_5.md`, each committed before the analysis it affects. Device labels follow Amendment 4. All device runs are listed in `phone_results/RUNS.md`.
 
 ## Requirements
 
@@ -55,9 +55,20 @@ Paths to the raw data are set in `fd_config.py`. `--quick` writes to `results_qu
 | `fd_runtime.py` | post hoc: ONNX Runtime and TensorFlow Lite check (needs `onnx`, `onnxruntime`, `tensorflow`) |
 | `fd_tilt.py` | post hoc: sensor-tilt sensitivity on the external datasets |
 | `fd_patient_level.py` | post hoc: patient-level coverage, chance and false alarms |
+| `fd_walk.py` | on-body walking test of Amendment 5 (`--setup`, `--check`) |
+| `fd_check_table2.py` | reproduction check of the event-level results |
+| `fd_posthoc.py` | shared helpers of the post hoc analyses |
+| `fd_timing.py` | post hoc: onset-to-cue timing against circular-shift chance |
+| `fd_no_fog.py` | post hoc: patients without any FoG episode |
+| `fd_duration.py` | post hoc: FoG-STAR coverage by type within duration strata |
+| `fd_axes.py`, `fd_axes_sts.py` | post hoc: axis direction estimated from the signals |
+| `fd_ap_direction.py`, `fd_flips.py` | post hoc: effect of axis sign on the decisions |
+| `fd_calibration.py` | post hoc: orientation calibration from gravity |
+| `fd_tflite_cause.py` | post hoc: source of the TensorFlow Lite difference (separate environment with `tensorflow==2.13.0`) |
 | `fd_tradeoff_figure.py` | coverage and false-alarm trade-off figure of the selected candidate |
 | `android/` | Android application source (Java and JNI) |
 | `results/` | frozen model record, cross-validation, external, precision, fault and fidelity results |
+| `results/posthoc/` | outputs of the later post hoc analyses |
 | `results/edge/` | model, replay and hash files used on the devices |
 | `phone_results/` | outputs of all device runs; raw sample logs are gzip-compressed |
 | `figures/` | coverage and false-alarm trade-off of the selected candidate |

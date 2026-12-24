@@ -1,0 +1,3 @@
+dataset,patients,patients_forwards,patients_backwards,undetermined,estimated_direction,model_data,condition,patients_inverted,decision_agreement_%,coverage_%,coverage_surrogate,p_coverage,false_alarms_per_hour,cue_on_%
+Daphnet,10,4,3,3,mixed,external,as recorded,0,100.0,74.15254237288136,45.72097457627119,0.0004997501249375312,8.078541374474053,28.676016830294532
+Daphnet,10,4,3,3,mixed,external,AP matched to DeFOG,3,95.62131837307153,70.33898305084746,42.846822033898306,0.0004997501249375312,6.664796633941093,24.82468443197756
