@@ -1,7 +1,7 @@
 {
   "title": "fog-cue-deploy: decision fidelity of a freezing-of-gait cue controller from training to Android devices",
   "upload_type": "software",
-  "description": "Code, pre-registered analysis plan, amendments, Android application source, frozen model record and device run outputs for a pre-registered evaluation of decision fidelity of a freezing-of-gait cue controller along the deployment chain from a Python reference to streaming Python, portable C and a live Android application.",
+  "description": "Code, pre-registered analysis plan, amendments, Android application source, frozen model record and device run outputs for a pre-registered evaluation of decision fidelity of a freezing-of-gait cue controller along the deployment chain from a Python reference to streaming Python, portable C and a live Android application. Version 1.4.0 adds the DeFOG detection results with the corrected event times.",
   "creators": [
     {"name": "Soliman, Ahmed M.", "affiliation": "Biomedical Engineering Department, Capital University (Formerly Helwan University), Cairo, Egypt"},
     {"name": "Gamil, Doaa Y. Nashaat", "affiliation": "Biomedical Engineering Department, Capital University (Formerly Helwan University), Cairo, Egypt"},
